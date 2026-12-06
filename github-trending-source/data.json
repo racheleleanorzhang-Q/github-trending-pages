@@ -1,14 +1,41 @@
 {
-  "updated_at": "2026-12-05 17:13:57 GMT+8",
-  "updated_ts": 1796462037,
+  "updated_at": "2026-12-06 16:58:13 GMT+8",
+  "updated_ts": 1796547493,
   "daily": {
     "top10": [
+      {
+        "full_name": "sponsors/Infisical",
+        "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "total_stars": 0,
+        "period_stars": 499,
+        "forks": 0,
+        "url": "https://github.com/sponsors/Infisical"
+      },
+      {
+        "full_name": "jundot/omlx",
+        "description": "Star jundot / omlx LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "language": "Python",
+        "total_stars": 24573,
+        "period_stars": 81,
+        "forks": 2364,
+        "url": "https://github.com/jundot/omlx"
+      },
+      {
+        "full_name": "sponsors/unslothai",
+        "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "total_stars": 0,
+        "period_stars": 181,
+        "forks": 0,
+        "url": "https://github.com/sponsors/unslothai"
+      },
       {
         "full_name": "sponsors/mattpocock",
         "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "total_stars": 0,
-        "period_stars": 694,
+        "period_stars": 1125,
         "forks": 0,
         "url": "https://github.com/sponsors/mattpocock"
       },
@@ -16,138 +43,138 @@
         "full_name": "bitcoin/bitcoin",
         "description": "Star bitcoin / bitcoin Bitcoin Core integration/staging tree",
         "language": "C++",
-        "total_stars": 91142,
-        "period_stars": 49,
-        "forks": 39574,
+        "total_stars": 91384,
+        "period_stars": 307,
+        "forks": 39668,
         "url": "https://github.com/bitcoin/bitcoin"
       },
       {
-        "full_name": "thesysdev/openui",
-        "description": "Star thesysdev / openui The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "total_stars": 17547,
-        "period_stars": 231,
-        "forks": 1241,
-        "url": "https://github.com/thesysdev/openui"
-      },
-      {
-        "full_name": "andrewyng/openworker",
-        "description": "",
-        "language": "Python",
-        "total_stars": 20580,
-        "period_stars": 297,
-        "forks": 2999,
-        "url": "https://github.com/andrewyng/openworker"
-      },
-      {
-        "full_name": "Universidade-Livre/ciencia-da-computacao",
-        "description": "Star Universidade-Livre / ciencia-da-computacao 🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-        "language": "",
-        "total_stars": 21375,
-        "period_stars": 59,
-        "forks": 1771,
-        "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
-      },
-      {
-        "full_name": "ravindu644/Droidspaces-OSS",
-        "description": "Star ravindu644 / Droidspaces-OSS A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-        "language": "Kotlin",
-        "total_stars": 3227,
-        "period_stars": 135,
-        "forks": 404,
-        "url": "https://github.com/ravindu644/Droidspaces-OSS"
-      },
-      {
-        "full_name": "BitterSecurity/Decepticon",
-        "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "total_stars": 7366,
-        "period_stars": 28,
-        "forks": 1487,
-        "url": "https://github.com/BitterSecurity/Decepticon"
-      },
-      {
-        "full_name": "sponsors/Infisical",
-        "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "language": "TypeScript",
+        "full_name": "sponsors/Niko1221",
+        "description": "Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
         "total_stars": 0,
-        "period_stars": 66,
+        "period_stars": 804,
         "forks": 0,
-        "url": "https://github.com/sponsors/Infisical"
+        "url": "https://github.com/sponsors/Niko1221"
+      },
+      {
+        "full_name": "ggml-org/llama.cpp",
+        "description": "Star ggml-org / llama.cpp LLM inference in C/C++",
+        "language": "C++",
+        "total_stars": 137772,
+        "period_stars": 173,
+        "forks": 26696,
+        "url": "https://github.com/ggml-org/llama.cpp"
       },
       {
         "full_name": "cursor/plugins",
         "description": "Star cursor / plugins Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "total_stars": 21751,
-        "period_stars": 279,
-        "forks": 2674,
+        "total_stars": 21990,
+        "period_stars": 274,
+        "forks": 2769,
         "url": "https://github.com/cursor/plugins"
       },
       {
-        "full_name": "ChromeDevTools/chrome-devtools-mcp",
-        "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents",
+        "full_name": "thesysdev/openui",
+        "description": "Star thesysdev / openui The Open Standard for Generative UI",
         "language": "TypeScript",
-        "total_stars": 60737,
-        "period_stars": 158,
-        "forks": 4949,
-        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        "total_stars": 18575,
+        "period_stars": 964,
+        "forks": 1353,
+        "url": "https://github.com/thesysdev/openui"
+      },
+      {
+        "full_name": "Alishahryar1/free-claude-code",
+        "description": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "total_stars": 77557,
+        "period_stars": 397,
+        "forks": 12117,
+        "url": "https://github.com/Alishahryar1/free-claude-code"
       }
     ],
     "ai_top10": [
-      {
-        "full_name": "sponsors/mattpocock",
-        "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "total_stars": 0,
-        "period_stars": 694,
-        "forks": 0,
-        "url": "https://github.com/sponsors/mattpocock"
-      },
-      {
-        "full_name": "ravindu644/Droidspaces-OSS",
-        "description": "Star ravindu644 / Droidspaces-OSS A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-        "language": "Kotlin",
-        "total_stars": 3227,
-        "period_stars": 135,
-        "forks": 404,
-        "url": "https://github.com/ravindu644/Droidspaces-OSS"
-      },
-      {
-        "full_name": "BitterSecurity/Decepticon",
-        "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "total_stars": 7366,
-        "period_stars": 28,
-        "forks": 1487,
-        "url": "https://github.com/BitterSecurity/Decepticon"
-      },
       {
         "full_name": "sponsors/Infisical",
         "description": "Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "language": "TypeScript",
         "total_stars": 0,
-        "period_stars": 66,
+        "period_stars": 499,
         "forks": 0,
         "url": "https://github.com/sponsors/Infisical"
+      },
+      {
+        "full_name": "jundot/omlx",
+        "description": "Star jundot / omlx LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "language": "Python",
+        "total_stars": 24573,
+        "period_stars": 81,
+        "forks": 2364,
+        "url": "https://github.com/jundot/omlx"
+      },
+      {
+        "full_name": "sponsors/unslothai",
+        "description": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "total_stars": 0,
+        "period_stars": 181,
+        "forks": 0,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      {
+        "full_name": "sponsors/mattpocock",
+        "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "total_stars": 0,
+        "period_stars": 1125,
+        "forks": 0,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      {
+        "full_name": "sponsors/Niko1221",
+        "description": "Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "total_stars": 0,
+        "period_stars": 804,
+        "forks": 0,
+        "url": "https://github.com/sponsors/Niko1221"
+      },
+      {
+        "full_name": "ggml-org/llama.cpp",
+        "description": "Star ggml-org / llama.cpp LLM inference in C/C++",
+        "language": "C++",
+        "total_stars": 137772,
+        "period_stars": 173,
+        "forks": 26696,
+        "url": "https://github.com/ggml-org/llama.cpp"
+      },
+      {
+        "full_name": "Alishahryar1/free-claude-code",
+        "description": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "total_stars": 77557,
+        "period_stars": 397,
+        "forks": 12117,
+        "url": "https://github.com/Alishahryar1/free-claude-code"
       },
       {
         "full_name": "ChromeDevTools/chrome-devtools-mcp",
         "description": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents",
         "language": "TypeScript",
-        "total_stars": 60737,
-        "period_stars": 158,
-        "forks": 4949,
+        "total_stars": 61116,
+        "period_stars": 345,
+        "forks": 5053,
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
       },
       {
-        "full_name": "TauricResearch/TradingAgents",
-        "description": "Star TauricResearch / TradingAgents TradingAgents: Towards Agentic Finance Research",
-        "language": "TypeScript",
-        "total_stars": 125359,
-        "period_stars": 215,
-        "forks": 23973,
-        "url": "https://github.com/TauricResearch/TradingAgents"
+        "full_name": "sponsors/VoltAgent",
+        "description": "Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "",
+        "total_stars": 0,
+        "period_stars": 1600,
+        "forks": 0,
+        "url": "https://github.com/sponsors/VoltAgent"
       }
     ]
   },
@@ -157,71 +184,80 @@
         "full_name": "anthropics/formal-math",
         "description": "",
         "language": "Lean",
-        "total_stars": 1969,
-        "period_stars": 761,
-        "forks": 254,
+        "total_stars": 2065,
+        "period_stars": 864,
+        "forks": 265,
         "url": "https://github.com/anthropics/formal-math"
       },
       {
         "full_name": "p-e-w/heretic",
         "description": "Star p-e-w / heretic Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
-        "total_stars": 45579,
-        "period_stars": 2050,
-        "forks": 8650,
+        "total_stars": 45779,
+        "period_stars": 2158,
+        "forks": 8798,
         "url": "https://github.com/p-e-w/heretic"
-      },
-      {
-        "full_name": "zhouxiaoka/autoclip",
-        "description": "Star zhouxiaoka / autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-        "language": "Python",
-        "total_stars": 22201,
-        "period_stars": 4676,
-        "forks": 3086,
-        "url": "https://github.com/zhouxiaoka/autoclip"
-      },
-      {
-        "full_name": "mvanhorn/last30days-skill",
-        "description": "Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-        "language": "Python",
-        "total_stars": 80824,
-        "period_stars": 4550,
-        "forks": 7507,
-        "url": "https://github.com/mvanhorn/last30days-skill"
       },
       {
         "full_name": "sponsors/VoltAgent",
         "description": "Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "total_stars": 0,
-        "period_stars": 3289,
+        "period_stars": 4625,
         "forks": 0,
         "url": "https://github.com/sponsors/VoltAgent"
+      },
+      {
+        "full_name": "mvanhorn/last30days-skill",
+        "description": "Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+        "language": "Python",
+        "total_stars": 81186,
+        "period_stars": 4425,
+        "forks": 7542,
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "full_name": "sponsors/elementalsouls",
+        "description": "Sponsor Star elementalsouls / Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "total_stars": 0,
+        "period_stars": 8163,
+        "forks": 0,
+        "url": "https://github.com/sponsors/elementalsouls"
+      },
+      {
+        "full_name": "zhouxiaoka/autoclip",
+        "description": "Star zhouxiaoka / autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "language": "Python",
+        "total_stars": 22440,
+        "period_stars": 4478,
+        "forks": 3113,
+        "url": "https://github.com/zhouxiaoka/autoclip"
       },
       {
         "full_name": "sponsors/cathrynlavery",
         "description": "Sponsor Star cathrynlavery / diagram-design Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "total_stars": 0,
-        "period_stars": 4880,
+        "period_stars": 4816,
         "forks": 0,
         "url": "https://github.com/sponsors/cathrynlavery"
       },
       {
-        "full_name": "HKUDS/CLI-Anything",
-        "description": "Star HKUDS / CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "language": "Python",
-        "total_stars": 71113,
-        "period_stars": 4236,
-        "forks": 6699,
-        "url": "https://github.com/HKUDS/CLI-Anything"
+        "full_name": "stablyai/orca",
+        "description": "Star stablyai / orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "total_stars": 158965,
+        "period_stars": 14537,
+        "forks": 10259,
+        "url": "https://github.com/stablyai/orca"
       },
       {
         "full_name": "sponsors/obra",
         "description": "Sponsor Star obra / superpowers An agentic skills framework &amp; software development methodology that works.",
         "language": "Shell",
         "total_stars": 0,
-        "period_stars": 6175,
+        "period_stars": 5922,
         "forks": 0,
         "url": "https://github.com/sponsors/obra"
       },
@@ -229,19 +265,10 @@
         "full_name": "google-labs-code/stitch-skills",
         "description": "Star google-labs-code / stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
-        "total_stars": 16579,
-        "period_stars": 2963,
-        "forks": 1909,
+        "total_stars": 16829,
+        "period_stars": 2930,
+        "forks": 1931,
         "url": "https://github.com/google-labs-code/stitch-skills"
-      },
-      {
-        "full_name": "stablyai/orca",
-        "description": "Star stablyai / orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "total_stars": 157165,
-        "period_stars": 14211,
-        "forks": 10108,
-        "url": "https://github.com/stablyai/orca"
       }
     ],
     "ai_top10": [
@@ -249,71 +276,80 @@
         "full_name": "anthropics/formal-math",
         "description": "",
         "language": "Lean",
-        "total_stars": 1969,
-        "period_stars": 761,
-        "forks": 254,
+        "total_stars": 2065,
+        "period_stars": 864,
+        "forks": 265,
         "url": "https://github.com/anthropics/formal-math"
       },
       {
         "full_name": "p-e-w/heretic",
         "description": "Star p-e-w / heretic Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
-        "total_stars": 45579,
-        "period_stars": 2050,
-        "forks": 8650,
+        "total_stars": 45779,
+        "period_stars": 2158,
+        "forks": 8798,
         "url": "https://github.com/p-e-w/heretic"
-      },
-      {
-        "full_name": "zhouxiaoka/autoclip",
-        "description": "Star zhouxiaoka / autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-        "language": "Python",
-        "total_stars": 22201,
-        "period_stars": 4676,
-        "forks": 3086,
-        "url": "https://github.com/zhouxiaoka/autoclip"
-      },
-      {
-        "full_name": "mvanhorn/last30days-skill",
-        "description": "Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-        "language": "Python",
-        "total_stars": 80824,
-        "period_stars": 4550,
-        "forks": 7507,
-        "url": "https://github.com/mvanhorn/last30days-skill"
       },
       {
         "full_name": "sponsors/VoltAgent",
         "description": "Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "total_stars": 0,
-        "period_stars": 3289,
+        "period_stars": 4625,
         "forks": 0,
         "url": "https://github.com/sponsors/VoltAgent"
+      },
+      {
+        "full_name": "mvanhorn/last30days-skill",
+        "description": "Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+        "language": "Python",
+        "total_stars": 81186,
+        "period_stars": 4425,
+        "forks": 7542,
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "full_name": "sponsors/elementalsouls",
+        "description": "Sponsor Star elementalsouls / Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "total_stars": 0,
+        "period_stars": 8163,
+        "forks": 0,
+        "url": "https://github.com/sponsors/elementalsouls"
+      },
+      {
+        "full_name": "zhouxiaoka/autoclip",
+        "description": "Star zhouxiaoka / autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "language": "Python",
+        "total_stars": 22440,
+        "period_stars": 4478,
+        "forks": 3113,
+        "url": "https://github.com/zhouxiaoka/autoclip"
       },
       {
         "full_name": "sponsors/cathrynlavery",
         "description": "Sponsor Star cathrynlavery / diagram-design Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "total_stars": 0,
-        "period_stars": 4880,
+        "period_stars": 4816,
         "forks": 0,
         "url": "https://github.com/sponsors/cathrynlavery"
       },
       {
-        "full_name": "HKUDS/CLI-Anything",
-        "description": "Star HKUDS / CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "language": "Python",
-        "total_stars": 71113,
-        "period_stars": 4236,
-        "forks": 6699,
-        "url": "https://github.com/HKUDS/CLI-Anything"
+        "full_name": "stablyai/orca",
+        "description": "Star stablyai / orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "total_stars": 158965,
+        "period_stars": 14537,
+        "forks": 10259,
+        "url": "https://github.com/stablyai/orca"
       },
       {
         "full_name": "sponsors/obra",
         "description": "Sponsor Star obra / superpowers An agentic skills framework &amp; software development methodology that works.",
         "language": "Shell",
         "total_stars": 0,
-        "period_stars": 6175,
+        "period_stars": 5922,
         "forks": 0,
         "url": "https://github.com/sponsors/obra"
       },
@@ -321,19 +357,10 @@
         "full_name": "google-labs-code/stitch-skills",
         "description": "Star google-labs-code / stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
-        "total_stars": 16579,
-        "period_stars": 2963,
-        "forks": 1909,
+        "total_stars": 16829,
+        "period_stars": 2930,
+        "forks": 1931,
         "url": "https://github.com/google-labs-code/stitch-skills"
-      },
-      {
-        "full_name": "stablyai/orca",
-        "description": "Star stablyai / orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "total_stars": 157165,
-        "period_stars": 14211,
-        "forks": 10108,
-        "url": "https://github.com/stablyai/orca"
       }
     ]
   }

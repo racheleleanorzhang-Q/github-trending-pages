@@ -1,189 +1,180 @@
 {
-  "updated_at": "2026-12-20 14:36:46 GMT+8",
-  "updated_ts": 1797748606,
+  "updated_at": "2026-12-21 15:23:00 GMT+8",
+  "updated_ts": 1797837780,
   "daily": {
     "top10": [
       {
         "full_name": "google/GNM",
         "description": "Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "total_stars": 3234,
-        "period_stars": 351,
-        "forks": 305,
+        "total_stars": 4826,
+        "period_stars": 1240,
+        "forks": 424,
         "url": "https://github.com/google/GNM"
-      },
-      {
-        "full_name": "sponsors/Leonxlnx",
-        "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
-        "language": "TypeScript",
-        "total_stars": 0,
-        "period_stars": 1319,
-        "forks": 0,
-        "url": "https://github.com/sponsors/Leonxlnx"
-      },
-      {
-        "full_name": "sponsors/sickn33",
-        "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "language": "Python",
-        "total_stars": 0,
-        "period_stars": 91,
-        "forks": 0,
-        "url": "https://github.com/sponsors/sickn33"
       },
       {
         "full_name": "sponsors/HiveForensics-AI",
         "description": "Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
         "language": "JavaScript",
         "total_stars": 0,
-        "period_stars": 21,
+        "period_stars": 327,
         "forks": 0,
         "url": "https://github.com/sponsors/HiveForensics-AI"
       },
       {
-        "full_name": "sponsors/mattpocock",
-        "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
+        "full_name": "sponsors/Leonxlnx",
+        "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
         "total_stars": 0,
-        "period_stars": 1170,
+        "period_stars": 1369,
         "forks": 0,
-        "url": "https://github.com/sponsors/mattpocock"
+        "url": "https://github.com/sponsors/Leonxlnx"
       },
       {
-        "full_name": "commaai/openpilot",
-        "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "full_name": "ag-ui-protocol/ag-ui",
+        "description": "Star ag-ui-protocol / ag-ui AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "total_stars": 23522,
+        "period_stars": 57,
+        "forks": 2073,
+        "url": "https://github.com/ag-ui-protocol/ag-ui"
+      },
+      {
+        "full_name": "sponsors/1jehuang",
+        "description": "Sponsor Star 1jehuang / jcode High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "total_stars": 0,
+        "period_stars": 180,
+        "forks": 0,
+        "url": "https://github.com/sponsors/1jehuang"
+      },
+      {
+        "full_name": "antirez/ds4",
+        "description": "Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "language": "C",
+        "total_stars": 25137,
+        "period_stars": 202,
+        "forks": 2459,
+        "url": "https://github.com/antirez/ds4"
+      },
+      {
+        "full_name": "sponsors/sickn33",
+        "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "total_stars": 66270,
-        "period_stars": 382,
-        "forks": 11643,
-        "url": "https://github.com/commaai/openpilot"
+        "total_stars": 0,
+        "period_stars": 613,
+        "forks": 0,
+        "url": "https://github.com/sponsors/sickn33"
+      },
+      {
+        "full_name": "google-research/harness2",
+        "description": "",
+        "language": "Python",
+        "total_stars": 31243,
+        "period_stars": 352,
+        "forks": 3098,
+        "url": "https://github.com/google-research/harness2"
+      },
+      {
+        "full_name": "SnailSploit/Claude-Red",
+        "description": "Star SnailSploit / Claude-Red claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "language": "Python",
+        "total_stars": 13125,
+        "period_stars": 188,
+        "forks": 1855,
+        "url": "https://github.com/SnailSploit/Claude-Red"
       },
       {
         "full_name": "sponsors/fastrepl",
         "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "total_stars": 0,
-        "period_stars": 595,
+        "period_stars": 533,
         "forks": 0,
         "url": "https://github.com/sponsors/fastrepl"
-      },
-      {
-        "full_name": "NVIDIA/physicsnemo",
-        "description": "Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "language": "Python",
-        "total_stars": 4185,
-        "period_stars": 304,
-        "forks": 912,
-        "url": "https://github.com/NVIDIA/physicsnemo"
-      },
-      {
-        "full_name": "antirez/ds4",
-        "description": "Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-        "language": "C",
-        "total_stars": 24911,
-        "period_stars": 77,
-        "forks": 2449,
-        "url": "https://github.com/antirez/ds4"
-      },
-      {
-        "full_name": "0x4m4/hexstrike-ai",
-        "description": "Star 0x4m4 / hexstrike-ai HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-        "language": "Python",
-        "total_stars": 15867,
-        "period_stars": 299,
-        "forks": 3282,
-        "url": "https://github.com/0x4m4/hexstrike-ai"
       }
     ],
     "ai_top10": [
       {
+        "full_name": "sponsors/HiveForensics-AI",
+        "description": "Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "language": "JavaScript",
+        "total_stars": 0,
+        "period_stars": 327,
+        "forks": 0,
+        "url": "https://github.com/sponsors/HiveForensics-AI"
+      },
+      {
         "full_name": "sponsors/Leonxlnx",
         "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "total_stars": 0,
-        "period_stars": 1319,
+        "period_stars": 1369,
         "forks": 0,
         "url": "https://github.com/sponsors/Leonxlnx"
+      },
+      {
+        "full_name": "ag-ui-protocol/ag-ui",
+        "description": "Star ag-ui-protocol / ag-ui AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "total_stars": 23522,
+        "period_stars": 57,
+        "forks": 2073,
+        "url": "https://github.com/ag-ui-protocol/ag-ui"
+      },
+      {
+        "full_name": "sponsors/1jehuang",
+        "description": "Sponsor Star 1jehuang / jcode High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "total_stars": 0,
+        "period_stars": 180,
+        "forks": 0,
+        "url": "https://github.com/sponsors/1jehuang"
+      },
+      {
+        "full_name": "antirez/ds4",
+        "description": "Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "language": "C",
+        "total_stars": 25137,
+        "period_stars": 202,
+        "forks": 2459,
+        "url": "https://github.com/antirez/ds4"
       },
       {
         "full_name": "sponsors/sickn33",
         "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "total_stars": 0,
-        "period_stars": 91,
+        "period_stars": 613,
         "forks": 0,
         "url": "https://github.com/sponsors/sickn33"
       },
       {
-        "full_name": "sponsors/HiveForensics-AI",
-        "description": "Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-        "language": "JavaScript",
-        "total_stars": 0,
-        "period_stars": 21,
-        "forks": 0,
-        "url": "https://github.com/sponsors/HiveForensics-AI"
-      },
-      {
-        "full_name": "sponsors/mattpocock",
-        "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "total_stars": 0,
-        "period_stars": 1170,
-        "forks": 0,
-        "url": "https://github.com/sponsors/mattpocock"
-      },
-      {
-        "full_name": "commaai/openpilot",
-        "description": "Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "full_name": "SnailSploit/Claude-Red",
+        "description": "Star SnailSploit / Claude-Red claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
         "language": "Python",
-        "total_stars": 66270,
-        "period_stars": 382,
-        "forks": 11643,
-        "url": "https://github.com/commaai/openpilot"
+        "total_stars": 13125,
+        "period_stars": 188,
+        "forks": 1855,
+        "url": "https://github.com/SnailSploit/Claude-Red"
       },
       {
         "full_name": "sponsors/fastrepl",
         "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "total_stars": 0,
-        "period_stars": 595,
+        "period_stars": 533,
         "forks": 0,
         "url": "https://github.com/sponsors/fastrepl"
       },
       {
-        "full_name": "NVIDIA/physicsnemo",
-        "description": "Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "language": "Python",
-        "total_stars": 4185,
-        "period_stars": 304,
-        "forks": 912,
-        "url": "https://github.com/NVIDIA/physicsnemo"
-      },
-      {
-        "full_name": "antirez/ds4",
-        "description": "Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-        "language": "C",
-        "total_stars": 24911,
-        "period_stars": 77,
-        "forks": 2449,
-        "url": "https://github.com/antirez/ds4"
-      },
-      {
-        "full_name": "0x4m4/hexstrike-ai",
-        "description": "Star 0x4m4 / hexstrike-ai HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-        "language": "Python",
-        "total_stars": 15867,
-        "period_stars": 299,
-        "forks": 3282,
-        "url": "https://github.com/0x4m4/hexstrike-ai"
-      },
-      {
-        "full_name": "seemoo-lab/openhaystack",
-        "description": "Star seemoo-lab / openhaystack Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-        "language": "Swift",
-        "total_stars": 15054,
-        "period_stars": 128,
-        "forks": 758,
-        "url": "https://github.com/seemoo-lab/openhaystack"
+        "full_name": "openhackai/OpenHack",
+        "description": "Star openhackai / OpenHack The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "total_stars": 3276,
+        "period_stars": 511,
+        "forks": 570,
+        "url": "https://github.com/openhackai/OpenHack"
       }
     ]
   },
@@ -193,91 +184,91 @@
         "full_name": "BitterSecurity/Decepticon",
         "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "total_stars": 20678,
-        "period_stars": 9188,
-        "forks": 3461,
+        "total_stars": 21290,
+        "period_stars": 9491,
+        "forks": 3583,
         "url": "https://github.com/BitterSecurity/Decepticon"
-      },
-      {
-        "full_name": "twobirdsfly/Hentai-Park",
-        "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "language": "TypeScript",
-        "total_stars": 20532,
-        "period_stars": 11441,
-        "forks": 2078,
-        "url": "https://github.com/twobirdsfly/Hentai-Park"
       },
       {
         "full_name": "openai/plugins",
         "description": "Star openai / plugins OpenAI Plugins",
         "language": "JavaScript",
-        "total_stars": 12310,
-        "period_stars": 3634,
-        "forks": 1445,
+        "total_stars": 12512,
+        "period_stars": 3746,
+        "forks": 1464,
         "url": "https://github.com/openai/plugins"
+      },
+      {
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "total_stars": 74560,
+        "period_stars": 4495,
+        "forks": 7220,
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "full_name": "twobirdsfly/Hentai-Park",
+        "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "total_stars": 22197,
+        "period_stars": 10070,
+        "forks": 2208,
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      {
+        "full_name": "Ray-lea/Argus",
+        "description": "Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "total_stars": 29893,
+        "period_stars": 11319,
+        "forks": 997,
+        "url": "https://github.com/Ray-lea/Argus"
+      },
+      {
+        "full_name": "sponsors/Leonxlnx",
+        "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "total_stars": 0,
+        "period_stars": 4287,
+        "forks": 0,
+        "url": "https://github.com/sponsors/Leonxlnx"
       },
       {
         "full_name": "sponsors/mksglu",
         "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "total_stars": 0,
-        "period_stars": 5515,
+        "period_stars": 4725,
         "forks": 0,
         "url": "https://github.com/sponsors/mksglu"
       },
       {
-        "full_name": "shanraisshan/claude-code-best-practice",
-        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "total_stars": 74147,
-        "period_stars": 4166,
-        "forks": 7180,
-        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        "full_name": "sponsors/abhinavxd",
+        "description": "Sponsor Star abhinavxd / libredesk Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "total_stars": 0,
+        "period_stars": 1662,
+        "forks": 0,
+        "url": "https://github.com/sponsors/abhinavxd"
       },
       {
-        "full_name": "Ray-lea/Argus",
-        "description": "Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "language": "Rust",
-        "total_stars": 27973,
-        "period_stars": 11610,
-        "forks": 936,
-        "url": "https://github.com/Ray-lea/Argus"
-      },
-      {
-        "full_name": "langbot-app/LangBot",
-        "description": "Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "full_name": "google-gemini/gemini-skills",
+        "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "total_stars": 26134,
-        "period_stars": 2531,
-        "forks": 2439,
-        "url": "https://github.com/langbot-app/LangBot"
+        "total_stars": 7504,
+        "period_stars": 2090,
+        "forks": 743,
+        "url": "https://github.com/google-gemini/gemini-skills"
       },
       {
         "full_name": "magnitudedev/magnitude",
         "description": "Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "total_stars": 23048,
-        "period_stars": 4755,
-        "forks": 1922,
+        "total_stars": 23524,
+        "period_stars": 4510,
+        "forks": 1980,
         "url": "https://github.com/magnitudedev/magnitude"
-      },
-      {
-        "full_name": "NousResearch/hermes-agent",
-        "description": "Star NousResearch / hermes-agent The agent that grows with you",
-        "language": "Python",
-        "total_stars": 274655,
-        "period_stars": 3944,
-        "forks": 62752,
-        "url": "https://github.com/NousResearch/hermes-agent"
-      },
-      {
-        "full_name": "shiyu-coder/Kronos",
-        "description": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets",
-        "language": "Python",
-        "total_stars": 50322,
-        "period_stars": 1443,
-        "forks": 8261,
-        "url": "https://github.com/shiyu-coder/Kronos"
       }
     ],
     "ai_top10": [
@@ -285,91 +276,91 @@
         "full_name": "BitterSecurity/Decepticon",
         "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "total_stars": 20678,
-        "period_stars": 9188,
-        "forks": 3461,
+        "total_stars": 21290,
+        "period_stars": 9491,
+        "forks": 3583,
         "url": "https://github.com/BitterSecurity/Decepticon"
-      },
-      {
-        "full_name": "twobirdsfly/Hentai-Park",
-        "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "language": "TypeScript",
-        "total_stars": 20532,
-        "period_stars": 11441,
-        "forks": 2078,
-        "url": "https://github.com/twobirdsfly/Hentai-Park"
       },
       {
         "full_name": "openai/plugins",
         "description": "Star openai / plugins OpenAI Plugins",
         "language": "JavaScript",
-        "total_stars": 12310,
-        "period_stars": 3634,
-        "forks": 1445,
+        "total_stars": 12512,
+        "period_stars": 3746,
+        "forks": 1464,
         "url": "https://github.com/openai/plugins"
+      },
+      {
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "total_stars": 74560,
+        "period_stars": 4495,
+        "forks": 7220,
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "full_name": "twobirdsfly/Hentai-Park",
+        "description": "Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "total_stars": 22197,
+        "period_stars": 10070,
+        "forks": 2208,
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      {
+        "full_name": "sponsors/Leonxlnx",
+        "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "total_stars": 0,
+        "period_stars": 4287,
+        "forks": 0,
+        "url": "https://github.com/sponsors/Leonxlnx"
       },
       {
         "full_name": "sponsors/mksglu",
         "description": "Sponsor Star mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "total_stars": 0,
-        "period_stars": 5515,
+        "period_stars": 4725,
         "forks": 0,
         "url": "https://github.com/sponsors/mksglu"
       },
       {
-        "full_name": "shanraisshan/claude-code-best-practice",
-        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "total_stars": 74147,
-        "period_stars": 4166,
-        "forks": 7180,
-        "url": "https://github.com/shanraisshan/claude-code-best-practice"
-      },
-      {
-        "full_name": "langbot-app/LangBot",
-        "description": "Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "full_name": "google-gemini/gemini-skills",
+        "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "total_stars": 26134,
-        "period_stars": 2531,
-        "forks": 2439,
-        "url": "https://github.com/langbot-app/LangBot"
+        "total_stars": 7504,
+        "period_stars": 2090,
+        "forks": 743,
+        "url": "https://github.com/google-gemini/gemini-skills"
       },
       {
         "full_name": "magnitudedev/magnitude",
         "description": "Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "total_stars": 23048,
-        "period_stars": 4755,
-        "forks": 1922,
+        "total_stars": 23524,
+        "period_stars": 4510,
+        "forks": 1980,
         "url": "https://github.com/magnitudedev/magnitude"
       },
       {
         "full_name": "NousResearch/hermes-agent",
         "description": "Star NousResearch / hermes-agent The agent that grows with you",
         "language": "Python",
-        "total_stars": 274655,
-        "period_stars": 3944,
-        "forks": 62752,
+        "total_stars": 274985,
+        "period_stars": 3706,
+        "forks": 62870,
         "url": "https://github.com/NousResearch/hermes-agent"
       },
       {
-        "full_name": "shiyu-coder/Kronos",
-        "description": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets",
+        "full_name": "langbot-app/LangBot",
+        "description": "Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
-        "total_stars": 50322,
-        "period_stars": 1443,
-        "forks": 8261,
-        "url": "https://github.com/shiyu-coder/Kronos"
-      },
-      {
-        "full_name": "google-gemini/gemini-skills",
-        "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions",
-        "language": "Python",
-        "total_stars": 7212,
-        "period_stars": 1508,
-        "forks": 723,
-        "url": "https://github.com/google-gemini/gemini-skills"
+        "total_stars": 26437,
+        "period_stars": 1952,
+        "forks": 2472,
+        "url": "https://github.com/langbot-app/LangBot"
       }
     ]
   }

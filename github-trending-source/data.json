@@ -1,282 +1,282 @@
 {
-  "updated_at": "2026-12-26 15:23:48 GMT+8",
-  "updated_ts": 1798269828,
+  "updated_at": "2026-12-27 15:24:07 GMT+8",
+  "updated_ts": 1798356247,
   "daily": {
     "top10": [
       {
-        "full_name": "ccch1mneyyy/dsh-Go",
-        "description": "Star ccch1mneyyy / dsh-Go dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "language": "Dart",
-        "total_stars": 78429,
-        "period_stars": 2375,
-        "forks": 3267,
-        "url": "https://github.com/ccch1mneyyy/dsh-Go"
-      },
-      {
-        "full_name": "google-gemini/demolab",
-        "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "language": "JavaScript",
-        "total_stars": 10349,
-        "period_stars": 870,
-        "forks": 642,
-        "url": "https://github.com/google-gemini/demolab"
-      },
-      {
-        "full_name": "alibaba/open-code-review",
-        "description": "Star alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
-        "language": "Go",
-        "total_stars": 61378,
-        "period_stars": 469,
-        "forks": 4751,
-        "url": "https://github.com/alibaba/open-code-review"
-      },
-      {
-        "full_name": "mlflow/mlflow",
-        "description": "Star mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "full_name": "Thysrael/Horizon",
+        "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "total_stars": 30406,
-        "period_stars": 69,
-        "forks": 6853,
-        "url": "https://github.com/mlflow/mlflow"
-      },
-      {
-        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
-        "total_stars": 172067,
-        "period_stars": 1962,
-        "forks": 17895,
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-      },
-      {
-        "full_name": "kalil0321/reverse-api-engineer",
-        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python",
-        "total_stars": 11887,
-        "period_stars": 1504,
-        "forks": 1096,
-        "url": "https://github.com/kalil0321/reverse-api-engineer"
-      },
-      {
-        "full_name": "Gamer92000/echo-dot-assist",
-        "description": "Star Gamer92000 / echo-dot-assist Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-        "language": "C",
-        "total_stars": 3852,
-        "period_stars": 281,
-        "forks": 348,
-        "url": "https://github.com/Gamer92000/echo-dot-assist"
-      },
-      {
-        "full_name": "ccch1mneyyy/dsh-TUI",
-        "description": "Star ccch1mneyyy / dsh-TUI DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-        "language": "TypeScript",
-        "total_stars": 9746,
-        "period_stars": 83,
-        "forks": 478,
-        "url": "https://github.com/ccch1mneyyy/dsh-TUI"
-      },
-      {
-        "full_name": "sponsors/pydantic",
-        "description": "Sponsor Star pydantic / monty A secure Python sandbox, written in Rust, for code written by AI.",
-        "language": "Rust",
-        "total_stars": 0,
-        "period_stars": 294,
-        "forks": 0,
-        "url": "https://github.com/sponsors/pydantic"
-      },
-      {
-        "full_name": "armanlife/arman-vpn-client",
-        "description": "Star armanlife / arman-vpn-client Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-        "language": "Go",
-        "total_stars": 2616,
-        "period_stars": 340,
-        "forks": 166,
-        "url": "https://github.com/armanlife/arman-vpn-client"
-      }
-    ],
-    "ai_top10": [
-      {
-        "full_name": "ccch1mneyyy/dsh-Go",
-        "description": "Star ccch1mneyyy / dsh-Go dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "language": "Dart",
-        "total_stars": 78429,
-        "period_stars": 2375,
-        "forks": 3267,
-        "url": "https://github.com/ccch1mneyyy/dsh-Go"
-      },
-      {
-        "full_name": "google-gemini/demolab",
-        "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "language": "JavaScript",
-        "total_stars": 10349,
-        "period_stars": 870,
-        "forks": 642,
-        "url": "https://github.com/google-gemini/demolab"
-      },
-      {
-        "full_name": "alibaba/open-code-review",
-        "description": "Star alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
-        "language": "Go",
-        "total_stars": 61378,
-        "period_stars": 469,
-        "forks": 4751,
-        "url": "https://github.com/alibaba/open-code-review"
-      },
-      {
-        "full_name": "mlflow/mlflow",
-        "description": "Star mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-        "language": "Python",
-        "total_stars": 30406,
-        "period_stars": 69,
-        "forks": 6853,
-        "url": "https://github.com/mlflow/mlflow"
-      },
-      {
-        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
-        "total_stars": 172067,
-        "period_stars": 1962,
-        "forks": 17895,
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-      },
-      {
-        "full_name": "kalil0321/reverse-api-engineer",
-        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python",
-        "total_stars": 11887,
-        "period_stars": 1504,
-        "forks": 1096,
-        "url": "https://github.com/kalil0321/reverse-api-engineer"
-      },
-      {
-        "full_name": "sponsors/pydantic",
-        "description": "Sponsor Star pydantic / monty A secure Python sandbox, written in Rust, for code written by AI.",
-        "language": "Rust",
-        "total_stars": 0,
-        "period_stars": 294,
-        "forks": 0,
-        "url": "https://github.com/sponsors/pydantic"
-      },
-      {
-        "full_name": "sponsors/BerriAI",
-        "description": "Sponsor Star BerriAI / litellm The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-        "language": "Python",
-        "total_stars": 0,
-        "period_stars": 271,
-        "forks": 0,
-        "url": "https://github.com/sponsors/BerriAI"
+        "total_stars": 20001,
+        "period_stars": 1276,
+        "forks": 2751,
+        "url": "https://github.com/Thysrael/Horizon"
       },
       {
         "full_name": "0x0funky/agent-sprite-forge",
         "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "total_stars": 7562,
-        "period_stars": 142,
-        "forks": 744,
+        "total_stars": 8258,
+        "period_stars": 512,
+        "forks": 785,
         "url": "https://github.com/0x0funky/agent-sprite-forge"
       },
       {
-        "full_name": "pingdotgg/t3code",
-        "description": "Star pingdotgg / t3code The best way to control Claude Code, Codex and more from any computer or phone",
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "total_stars": 173322,
+        "period_stars": 1299,
+        "forks": 17980,
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "full_name": "google/or-tools",
+        "description": "Star google / or-tools Google's Operations Research tools:",
+        "language": "C++",
+        "total_stars": 15493,
+        "period_stars": 207,
+        "forks": 2699,
+        "url": "https://github.com/google/or-tools"
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "total_stars": 13288,
+        "period_stars": 1380,
+        "forks": 1216,
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      {
+        "full_name": "anthropics/claude-code-action",
+        "description": "",
         "language": "TypeScript",
-        "total_stars": 112581,
-        "period_stars": 1281,
-        "forks": 18539,
-        "url": "https://github.com/pingdotgg/t3code"
+        "total_stars": 11094,
+        "period_stars": 253,
+        "forks": 2423,
+        "url": "https://github.com/anthropics/claude-code-action"
+      },
+      {
+        "full_name": "thesysdev/openui",
+        "description": "Star thesysdev / openui The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "total_stars": 27010,
+        "period_stars": 938,
+        "forks": 1758,
+        "url": "https://github.com/thesysdev/openui"
+      },
+      {
+        "full_name": "alibaba/open-code-review",
+        "description": "Star alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+        "language": "Go",
+        "total_stars": 62009,
+        "period_stars": 433,
+        "forks": 4806,
+        "url": "https://github.com/alibaba/open-code-review"
+      },
+      {
+        "full_name": "google-gemini/demolab",
+        "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "total_stars": 10918,
+        "period_stars": 740,
+        "forks": 673,
+        "url": "https://github.com/google-gemini/demolab"
+      },
+      {
+        "full_name": "future-agi/future-agi",
+        "description": "Star future-agi / future-agi Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "language": "Python",
+        "total_stars": 6663,
+        "period_stars": 906,
+        "forks": 806,
+        "url": "https://github.com/future-agi/future-agi"
+      }
+    ],
+    "ai_top10": [
+      {
+        "full_name": "Thysrael/Horizon",
+        "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "total_stars": 20001,
+        "period_stars": 1276,
+        "forks": 2751,
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "total_stars": 8258,
+        "period_stars": 512,
+        "forks": 785,
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "total_stars": 173322,
+        "period_stars": 1299,
+        "forks": 17980,
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "total_stars": 13288,
+        "period_stars": 1380,
+        "forks": 1216,
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      {
+        "full_name": "anthropics/claude-code-action",
+        "description": "",
+        "language": "TypeScript",
+        "total_stars": 11094,
+        "period_stars": 253,
+        "forks": 2423,
+        "url": "https://github.com/anthropics/claude-code-action"
+      },
+      {
+        "full_name": "alibaba/open-code-review",
+        "description": "Star alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+        "language": "Go",
+        "total_stars": 62009,
+        "period_stars": 433,
+        "forks": 4806,
+        "url": "https://github.com/alibaba/open-code-review"
+      },
+      {
+        "full_name": "google-gemini/demolab",
+        "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "total_stars": 10918,
+        "period_stars": 740,
+        "forks": 673,
+        "url": "https://github.com/google-gemini/demolab"
+      },
+      {
+        "full_name": "future-agi/future-agi",
+        "description": "Star future-agi / future-agi Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "language": "Python",
+        "total_stars": 6663,
+        "period_stars": 906,
+        "forks": 806,
+        "url": "https://github.com/future-agi/future-agi"
+      },
+      {
+        "full_name": "sergebulaev/linkedin-skills",
+        "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "total_stars": 7438,
+        "period_stars": 71,
+        "forks": 1127,
+        "url": "https://github.com/sergebulaev/linkedin-skills"
+      },
+      {
+        "full_name": "meta/astryx",
+        "description": "Star meta / astryx An open source design system that's fully customizable and agent ready",
+        "language": "TypeScript",
+        "total_stars": 37928,
+        "period_stars": 183,
+        "forks": 2881,
+        "url": "https://github.com/meta/astryx"
       }
     ]
   },
   "weekly": {
     "top10": [
       {
+        "full_name": "google/GNM",
+        "description": "Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "total_stars": 10288,
+        "period_stars": 7764,
+        "forks": 950,
+        "url": "https://github.com/google/GNM"
+      },
+      {
         "full_name": "sponsors/Leonxlnx",
         "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "total_stars": 0,
-        "period_stars": 9306,
+        "period_stars": 8807,
         "forks": 0,
         "url": "https://github.com/sponsors/Leonxlnx"
-      },
-      {
-        "full_name": "deepseek-ai/3FS",
-        "description": "Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-        "language": "C++",
-        "total_stars": 12830,
-        "period_stars": 2137,
-        "forks": 1345,
-        "url": "https://github.com/deepseek-ai/3FS"
       },
       {
         "full_name": "kalil0321/reverse-api-engineer",
         "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "total_stars": 11888,
-        "period_stars": 4978,
-        "forks": 1096,
+        "total_stars": 13288,
+        "period_stars": 6164,
+        "forks": 1216,
         "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      {
+        "full_name": "deepseek-ai/3FS",
+        "description": "Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "total_stars": 12912,
+        "period_stars": 2021,
+        "forks": 1352,
+        "url": "https://github.com/deepseek-ai/3FS"
       },
       {
         "full_name": "sponsors/fastrepl",
         "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "total_stars": 0,
-        "period_stars": 4169,
+        "period_stars": 3827,
         "forks": 0,
         "url": "https://github.com/sponsors/fastrepl"
-      },
-      {
-        "full_name": "shanraisshan/claude-code-best-practice",
-        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "total_stars": 75963,
-        "period_stars": 2788,
-        "forks": 7339,
-        "url": "https://github.com/shanraisshan/claude-code-best-practice"
       },
       {
         "full_name": "NVIDIA/garak",
         "description": "Star NVIDIA / garak the LLM vulnerability scanner",
         "language": "Python",
-        "total_stars": 13278,
-        "period_stars": 2675,
-        "forks": 1945,
+        "total_stars": 13406,
+        "period_stars": 2811,
+        "forks": 1962,
         "url": "https://github.com/NVIDIA/garak"
       },
       {
         "full_name": "HKUDS/Vibe-Trading",
         "description": "Star HKUDS / Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "total_stars": 43783,
-        "period_stars": 3482,
-        "forks": 6876,
+        "total_stars": 44049,
+        "period_stars": 3586,
+        "forks": 6918,
         "url": "https://github.com/HKUDS/Vibe-Trading"
       },
       {
         "full_name": "sponsors/sickn33",
-        "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "total_stars": 0,
-        "period_stars": 3351,
+        "period_stars": 3392,
         "forks": 0,
         "url": "https://github.com/sponsors/sickn33"
       },
       {
-        "full_name": "Ray-lea/Argus",
-        "description": "Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "language": "Rust",
-        "total_stars": 37724,
-        "period_stars": 11506,
-        "forks": 1230,
-        "url": "https://github.com/Ray-lea/Argus"
+        "full_name": "Thysrael/Horizon",
+        "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "total_stars": 20001,
+        "period_stars": 2691,
+        "forks": 2751,
+        "url": "https://github.com/Thysrael/Horizon"
       },
       {
         "full_name": "immich-app/immich",
         "description": "Star immich-app / immich High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
-        "total_stars": 124157,
-        "period_stars": 2295,
-        "forks": 8095,
+        "total_stars": 124347,
+        "period_stars": 2331,
+        "forks": 8112,
         "url": "https://github.com/immich-app/immich"
       }
     ],
@@ -286,90 +286,90 @@
         "description": "Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "total_stars": 0,
-        "period_stars": 9306,
+        "period_stars": 8807,
         "forks": 0,
         "url": "https://github.com/sponsors/Leonxlnx"
-      },
-      {
-        "full_name": "deepseek-ai/3FS",
-        "description": "Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-        "language": "C++",
-        "total_stars": 12830,
-        "period_stars": 2137,
-        "forks": 1345,
-        "url": "https://github.com/deepseek-ai/3FS"
       },
       {
         "full_name": "kalil0321/reverse-api-engineer",
         "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "total_stars": 11888,
-        "period_stars": 4978,
-        "forks": 1096,
+        "total_stars": 13288,
+        "period_stars": 6164,
+        "forks": 1216,
         "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      {
+        "full_name": "deepseek-ai/3FS",
+        "description": "Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "total_stars": 12912,
+        "period_stars": 2021,
+        "forks": 1352,
+        "url": "https://github.com/deepseek-ai/3FS"
       },
       {
         "full_name": "sponsors/fastrepl",
         "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "total_stars": 0,
-        "period_stars": 4169,
+        "period_stars": 3827,
         "forks": 0,
         "url": "https://github.com/sponsors/fastrepl"
-      },
-      {
-        "full_name": "shanraisshan/claude-code-best-practice",
-        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "total_stars": 75963,
-        "period_stars": 2788,
-        "forks": 7339,
-        "url": "https://github.com/shanraisshan/claude-code-best-practice"
       },
       {
         "full_name": "NVIDIA/garak",
         "description": "Star NVIDIA / garak the LLM vulnerability scanner",
         "language": "Python",
-        "total_stars": 13278,
-        "period_stars": 2675,
-        "forks": 1945,
+        "total_stars": 13406,
+        "period_stars": 2811,
+        "forks": 1962,
         "url": "https://github.com/NVIDIA/garak"
       },
       {
         "full_name": "HKUDS/Vibe-Trading",
         "description": "Star HKUDS / Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "total_stars": 43783,
-        "period_stars": 3482,
-        "forks": 6876,
+        "total_stars": 44049,
+        "period_stars": 3586,
+        "forks": 6918,
         "url": "https://github.com/HKUDS/Vibe-Trading"
       },
       {
         "full_name": "sponsors/sickn33",
-        "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "description": "Sponsor Star sickn33 / agentic-awesome-skills 3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "total_stars": 0,
-        "period_stars": 3351,
+        "period_stars": 3392,
         "forks": 0,
         "url": "https://github.com/sponsors/sickn33"
       },
       {
-        "full_name": "google-gemini/gemini-skills",
-        "description": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions",
+        "full_name": "Thysrael/Horizon",
+        "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "total_stars": 8246,
-        "period_stars": 1810,
-        "forks": 813,
-        "url": "https://github.com/google-gemini/gemini-skills"
+        "total_stars": 20001,
+        "period_stars": 2691,
+        "forks": 2751,
+        "url": "https://github.com/Thysrael/Horizon"
       },
       {
-        "full_name": "sponsors/1jehuang",
-        "description": "Sponsor Star 1jehuang / jcode High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "language": "Rust",
-        "total_stars": 0,
-        "period_stars": 1435,
-        "forks": 0,
-        "url": "https://github.com/sponsors/1jehuang"
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "description": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "total_stars": 76238,
+        "period_stars": 2180,
+        "forks": 7358,
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "full_name": "mlflow/mlflow",
+        "description": "Star mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "total_stars": 30564,
+        "period_stars": 1207,
+        "forks": 6863,
+        "url": "https://github.com/mlflow/mlflow"
       }
     ]
   }

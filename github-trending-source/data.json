@@ -1,366 +1,375 @@
 {
-  "updated_at": "2027-01-01 16:33:04 GMT+8",
-  "updated_ts": 1798792384,
+  "updated_at": "2027-01-02 15:52:00 GMT+8",
+  "updated_ts": 1798876320,
   "daily": {
     "top10": [
-      {
-        "full_name": "0x0funky/agent-sprite-forge",
-        "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "language": "Python",
-        "total_stars": 16247,
-        "period_stars": 1260,
-        "forks": 1319,
-        "url": "https://github.com/0x0funky/agent-sprite-forge"
-      },
-      {
-        "full_name": "sponsors/mattpocock",
-        "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "total_stars": 0,
-        "period_stars": 1489,
-        "forks": 0,
-        "url": "https://github.com/sponsors/mattpocock"
-      },
-      {
-        "full_name": "KeygraphHQ/shannon",
-        "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-        "language": "TypeScript",
-        "total_stars": 56134,
-        "period_stars": 207,
-        "forks": 6625,
-        "url": "https://github.com/KeygraphHQ/shannon"
-      },
-      {
-        "full_name": "opendatalab/MinerU",
-        "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "total_stars": 90791,
-        "period_stars": 968,
-        "forks": 7289,
-        "url": "https://github.com/opendatalab/MinerU"
-      },
-      {
-        "full_name": "sponsors/soxoj",
-        "description": "Sponsor Star soxoj / maigret 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-        "language": "Python",
-        "total_stars": 0,
-        "period_stars": 152,
-        "forks": 0,
-        "url": "https://github.com/sponsors/soxoj"
-      },
-      {
-        "full_name": "firecrawl/firecrawl",
-        "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "language": "TypeScript",
-        "total_stars": 227629,
-        "period_stars": 1189,
-        "forks": 11877,
-        "url": "https://github.com/firecrawl/firecrawl"
-      },
-      {
-        "full_name": "shinyobjectz/raea",
-        "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "language": "TypeScript",
-        "total_stars": 9913,
-        "period_stars": 318,
-        "forks": 706,
-        "url": "https://github.com/shinyobjectz/raea"
-      },
-      {
-        "full_name": "hatchet-dev/hatchet",
-        "description": "Star hatchet-dev / hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-        "language": "Go",
-        "total_stars": 8856,
-        "period_stars": 35,
-        "forks": 603,
-        "url": "https://github.com/hatchet-dev/hatchet"
-      },
-      {
-        "full_name": "bytedance/deer-flow",
-        "description": "Star bytedance / deer-flow An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "language": "Python",
-        "total_stars": 88436,
-        "period_stars": 376,
-        "forks": 12670,
-        "url": "https://github.com/bytedance/deer-flow"
-      },
       {
         "full_name": "physicsdolphin/nv-uefi-unlocker",
         "description": "Star physicsdolphin / nv-uefi-unlocker UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
         "language": "Rust",
-        "total_stars": 8174,
-        "period_stars": 1774,
-        "forks": 572,
+        "total_stars": 10069,
+        "period_stars": 1564,
+        "forks": 668,
         "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
-      }
-    ],
-    "ai_top10": [
-      {
-        "full_name": "0x0funky/agent-sprite-forge",
-        "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "language": "Python",
-        "total_stars": 16247,
-        "period_stars": 1260,
-        "forks": 1319,
-        "url": "https://github.com/0x0funky/agent-sprite-forge"
       },
       {
         "full_name": "sponsors/mattpocock",
         "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "total_stars": 0,
-        "period_stars": 1489,
+        "period_stars": 1051,
         "forks": 0,
         "url": "https://github.com/sponsors/mattpocock"
+      },
+      {
+        "full_name": "firecrawl/firecrawl",
+        "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "total_stars": 228651,
+        "period_stars": 909,
+        "forks": 11936,
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "full_name": "t8y2/motty",
+        "description": "Star t8y2 / motty SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "total_stars": 7114,
+        "period_stars": 124,
+        "forks": 644,
+        "url": "https://github.com/t8y2/motty"
+      },
+      {
+        "full_name": "sponsors/AlexsJones",
+        "description": "Sponsor Star AlexsJones / llmfit Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "total_stars": 0,
+        "period_stars": 45,
+        "forks": 0,
+        "url": "https://github.com/sponsors/AlexsJones"
+      },
+      {
+        "full_name": "OpenBMB/MiniCPM-o",
+        "description": "Star OpenBMB / MiniCPM-o See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "total_stars": 28447,
+        "period_stars": 362,
+        "forks": 2235,
+        "url": "https://github.com/OpenBMB/MiniCPM-o"
       },
       {
         "full_name": "KeygraphHQ/shannon",
         "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
-        "total_stars": 56134,
-        "period_stars": 207,
-        "forks": 6625,
+        "total_stars": 56586,
+        "period_stars": 444,
+        "forks": 6663,
         "url": "https://github.com/KeygraphHQ/shannon"
-      },
-      {
-        "full_name": "opendatalab/MinerU",
-        "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "total_stars": 90791,
-        "period_stars": 968,
-        "forks": 7289,
-        "url": "https://github.com/opendatalab/MinerU"
       },
       {
         "full_name": "sponsors/soxoj",
         "description": "Sponsor Star soxoj / maigret 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "language": "Python",
         "total_stars": 0,
-        "period_stars": 152,
+        "period_stars": 684,
         "forks": 0,
         "url": "https://github.com/sponsors/soxoj"
+      },
+      {
+        "full_name": "google/osv-scanner",
+        "description": "Star google / osv-scanner Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "language": "Go",
+        "total_stars": 12750,
+        "period_stars": 144,
+        "forks": 984,
+        "url": "https://github.com/google/osv-scanner"
+      },
+      {
+        "full_name": "LadybirdBrowser/ladybird",
+        "description": "Star LadybirdBrowser / ladybird Truly independent web browser",
+        "language": "Rust",
+        "total_stars": 73719,
+        "period_stars": 161,
+        "forks": 3567,
+        "url": "https://github.com/LadybirdBrowser/ladybird"
+      }
+    ],
+    "ai_top10": [
+      {
+        "full_name": "sponsors/mattpocock",
+        "description": "Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "total_stars": 0,
+        "period_stars": 1051,
+        "forks": 0,
+        "url": "https://github.com/sponsors/mattpocock"
       },
       {
         "full_name": "firecrawl/firecrawl",
         "description": "Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "total_stars": 227629,
-        "period_stars": 1189,
-        "forks": 11877,
+        "total_stars": 228651,
+        "period_stars": 909,
+        "forks": 11936,
         "url": "https://github.com/firecrawl/firecrawl"
       },
       {
-        "full_name": "shinyobjectz/raea",
-        "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "full_name": "t8y2/motty",
+        "description": "Star t8y2 / motty SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "total_stars": 7114,
+        "period_stars": 124,
+        "forks": 644,
+        "url": "https://github.com/t8y2/motty"
+      },
+      {
+        "full_name": "sponsors/AlexsJones",
+        "description": "Sponsor Star AlexsJones / llmfit Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "total_stars": 0,
+        "period_stars": 45,
+        "forks": 0,
+        "url": "https://github.com/sponsors/AlexsJones"
+      },
+      {
+        "full_name": "KeygraphHQ/shannon",
+        "description": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
-        "total_stars": 9913,
-        "period_stars": 318,
-        "forks": 706,
-        "url": "https://github.com/shinyobjectz/raea"
+        "total_stars": 56586,
+        "period_stars": 444,
+        "forks": 6663,
+        "url": "https://github.com/KeygraphHQ/shannon"
+      },
+      {
+        "full_name": "sponsors/soxoj",
+        "description": "Sponsor Star soxoj / maigret 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "total_stars": 0,
+        "period_stars": 684,
+        "forks": 0,
+        "url": "https://github.com/sponsors/soxoj"
+      },
+      {
+        "full_name": "sponsors/unslothai",
+        "description": "Sponsor Star unslothai / unsloth Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "total_stars": 0,
+        "period_stars": 200,
+        "forks": 0,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      {
+        "full_name": "huggingface/speech-to-speech",
+        "description": "Star huggingface / speech-to-speech Build voice agents with open-source models",
+        "language": "Python",
+        "total_stars": 14903,
+        "period_stars": 195,
+        "forks": 1821,
+        "url": "https://github.com/huggingface/speech-to-speech"
       },
       {
         "full_name": "hatchet-dev/hatchet",
         "description": "Star hatchet-dev / hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "language": "Go",
-        "total_stars": 8856,
-        "period_stars": 35,
-        "forks": 603,
+        "total_stars": 9235,
+        "period_stars": 309,
+        "forks": 626,
         "url": "https://github.com/hatchet-dev/hatchet"
       },
       {
-        "full_name": "bytedance/deer-flow",
-        "description": "Star bytedance / deer-flow An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "full_name": "NVIDIA/SkillEvaluator",
+        "description": "Star NVIDIA / SkillEvaluator Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
         "language": "Python",
-        "total_stars": 88436,
-        "period_stars": 376,
-        "forks": 12670,
-        "url": "https://github.com/bytedance/deer-flow"
+        "total_stars": 6070,
+        "period_stars": 177,
+        "forks": 532,
+        "url": "https://github.com/NVIDIA/SkillEvaluator"
       }
     ]
   },
   "weekly": {
     "top10": [
       {
-        "full_name": "Thysrael/Horizon",
-        "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "total_stars": 25066,
-        "period_stars": 8402,
-        "forks": 3210,
-        "url": "https://github.com/Thysrael/Horizon"
-      },
-      {
         "full_name": "0x0funky/agent-sprite-forge",
-        "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "description": "Star 0x0funky / agent-sprite-forge Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
-        "total_stars": 16247,
-        "period_stars": 8531,
-        "forks": 1319,
+        "total_stars": 16856,
+        "period_stars": 9273,
+        "forks": 1362,
         "url": "https://github.com/0x0funky/agent-sprite-forge"
       },
       {
-        "full_name": "kalil0321/reverse-api-engineer",
-        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "full_name": "Thysrael/Horizon",
+        "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "total_stars": 17611,
-        "period_stars": 7424,
-        "forks": 1629,
-        "url": "https://github.com/kalil0321/reverse-api-engineer"
+        "total_stars": 25358,
+        "period_stars": 7767,
+        "forks": 3245,
+        "url": "https://github.com/Thysrael/Horizon"
       },
       {
         "full_name": "opendatalab/MinerU",
         "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "total_stars": 90792,
-        "period_stars": 4706,
-        "forks": 7289,
+        "total_stars": 91104,
+        "period_stars": 5320,
+        "forks": 7314,
         "url": "https://github.com/opendatalab/MinerU"
       },
       {
-        "full_name": "Panniantong/Agent-Reach",
-        "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "full_name": "kalil0321/reverse-api-engineer",
+        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "total_stars": 131892,
-        "period_stars": 8475,
-        "forks": 11841,
-        "url": "https://github.com/Panniantong/Agent-Reach"
+        "total_stars": 18608,
+        "period_stars": 7012,
+        "forks": 1706,
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
       },
       {
         "full_name": "BitterSecurity/Decepticon",
         "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "total_stars": 33409,
-        "period_stars": 9499,
-        "forks": 5909,
+        "total_stars": 34533,
+        "period_stars": 9949,
+        "forks": 6106,
         "url": "https://github.com/BitterSecurity/Decepticon"
       },
       {
-        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "full_name": "Panniantong/Agent-Reach",
+        "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "total_stars": 177548,
-        "period_stars": 8164,
-        "forks": 18325,
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        "total_stars": 132359,
+        "period_stars": 8655,
+        "forks": 11884,
+        "url": "https://github.com/Panniantong/Agent-Reach"
       },
       {
         "full_name": "anhao/ai-pose-gallery-zh",
         "description": "Star anhao / ai-pose-gallery-zh Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
         "language": "TypeScript",
-        "total_stars": 13827,
-        "period_stars": 2643,
-        "forks": 3464,
+        "total_stars": 14064,
+        "period_stars": 2851,
+        "forks": 3510,
         "url": "https://github.com/anhao/ai-pose-gallery-zh"
       },
       {
-        "full_name": "sergebulaev/linkedin-skills",
-        "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "total_stars": 9837,
-        "period_stars": 2947,
-        "forks": 1243,
-        "url": "https://github.com/sergebulaev/linkedin-skills"
+        "total_stars": 178153,
+        "period_stars": 6816,
+        "forks": 18386,
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       },
       {
         "full_name": "shinyobjectz/raea",
         "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "language": "TypeScript",
-        "total_stars": 9913,
-        "period_stars": 2488,
-        "forks": 706,
+        "total_stars": 10418,
+        "period_stars": 3557,
+        "forks": 737,
         "url": "https://github.com/shinyobjectz/raea"
+      },
+      {
+        "full_name": "sergebulaev/linkedin-skills",
+        "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "total_stars": 10007,
+        "period_stars": 3072,
+        "forks": 1249,
+        "url": "https://github.com/sergebulaev/linkedin-skills"
       }
     ],
     "ai_top10": [
       {
-        "full_name": "Thysrael/Horizon",
-        "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "total_stars": 25066,
-        "period_stars": 8402,
-        "forks": 3210,
-        "url": "https://github.com/Thysrael/Horizon"
-      },
-      {
         "full_name": "0x0funky/agent-sprite-forge",
-        "description": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "description": "Star 0x0funky / agent-sprite-forge Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
-        "total_stars": 16247,
-        "period_stars": 8531,
-        "forks": 1319,
+        "total_stars": 16856,
+        "period_stars": 9273,
+        "forks": 1362,
         "url": "https://github.com/0x0funky/agent-sprite-forge"
       },
       {
-        "full_name": "kalil0321/reverse-api-engineer",
-        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "full_name": "Thysrael/Horizon",
+        "description": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "total_stars": 17611,
-        "period_stars": 7424,
-        "forks": 1629,
-        "url": "https://github.com/kalil0321/reverse-api-engineer"
+        "total_stars": 25358,
+        "period_stars": 7767,
+        "forks": 3245,
+        "url": "https://github.com/Thysrael/Horizon"
       },
       {
         "full_name": "opendatalab/MinerU",
         "description": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "total_stars": 90792,
-        "period_stars": 4706,
-        "forks": 7289,
+        "total_stars": 91104,
+        "period_stars": 5320,
+        "forks": 7314,
         "url": "https://github.com/opendatalab/MinerU"
       },
       {
-        "full_name": "Panniantong/Agent-Reach",
-        "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "full_name": "kalil0321/reverse-api-engineer",
+        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "total_stars": 131892,
-        "period_stars": 8475,
-        "forks": 11841,
-        "url": "https://github.com/Panniantong/Agent-Reach"
+        "total_stars": 18608,
+        "period_stars": 7012,
+        "forks": 1706,
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
       },
       {
         "full_name": "BitterSecurity/Decepticon",
         "description": "Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "total_stars": 33409,
-        "period_stars": 9499,
-        "forks": 5909,
+        "total_stars": 34533,
+        "period_stars": 9949,
+        "forks": 6106,
         "url": "https://github.com/BitterSecurity/Decepticon"
       },
       {
-        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "full_name": "Panniantong/Agent-Reach",
+        "description": "Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "total_stars": 177548,
-        "period_stars": 8164,
-        "forks": 18325,
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        "total_stars": 132359,
+        "period_stars": 8655,
+        "forks": 11884,
+        "url": "https://github.com/Panniantong/Agent-Reach"
       },
       {
         "full_name": "anhao/ai-pose-gallery-zh",
         "description": "Star anhao / ai-pose-gallery-zh Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
         "language": "TypeScript",
-        "total_stars": 13827,
-        "period_stars": 2643,
-        "forks": 3464,
+        "total_stars": 14064,
+        "period_stars": 2851,
+        "forks": 3510,
         "url": "https://github.com/anhao/ai-pose-gallery-zh"
       },
       {
-        "full_name": "sergebulaev/linkedin-skills",
-        "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "total_stars": 9837,
-        "period_stars": 2947,
-        "forks": 1243,
-        "url": "https://github.com/sergebulaev/linkedin-skills"
+        "total_stars": 178153,
+        "period_stars": 6816,
+        "forks": 18386,
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       },
       {
         "full_name": "shinyobjectz/raea",
         "description": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "language": "TypeScript",
-        "total_stars": 9913,
-        "period_stars": 2488,
-        "forks": 706,
+        "total_stars": 10418,
+        "period_stars": 3557,
+        "forks": 737,
         "url": "https://github.com/shinyobjectz/raea"
+      },
+      {
+        "full_name": "sergebulaev/linkedin-skills",
+        "description": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "total_stars": 10007,
+        "period_stars": 3072,
+        "forks": 1249,
+        "url": "https://github.com/sergebulaev/linkedin-skills"
       }
     ]
   }
